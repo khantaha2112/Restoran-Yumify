@@ -60,19 +60,19 @@
                             <div class="row g-3">
                                 <div class="">
                                     <div class="form-floating">
-                                        <input name="username" type="text" class="form-control" id="name" placeholder="Your Name">
+                                        <input name="username" type="text" class="form-control" id="name" placeholder="Your Name" required>
                                         <label for="name">Username</label>
                                     </div>
                                 </div>
                                 <div class="">
                                     <div class="form-floating">
-                                        <input name="email" type="email" class="form-control" id="email" placeholder="Your Email">
+                                        <input name="email" type="email" class="form-control" id="email" placeholder="Your Email" required>
                                         <label for="email">Your Email</label>
                                     </div>
                                 </div>
                                 <div class="">
                                     <div class="form-floating">
-                                        <input name="password" type="password" class="form-control" id="email" placeholder="Your Email">
+                                        <input name="password" type="password" class="form-control" id="email" placeholder="Your Email" required>
                                         <label for="password">Password</label>
                                     </div>
                                 </div>

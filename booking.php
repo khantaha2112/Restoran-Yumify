@@ -74,7 +74,19 @@
                                         <button name="submit" class="btn btn-primary w-100 py-3" type="submit">Book Now</button>
                                     </div>
                                 <?php else : ?>
-                                    <p>login to book a table</p>
+                                    <!-- <p>login to book a table</p> -->
+
+                                    <p class="text-center" style=" font-size: 22px; font-weight: bold; animation: highlightText 1s ease-in-out infinite;">
+    First Login to Book a Table
+</p>
+
+<style>
+    @keyframes highlightText {
+        0% { color: #000; }
+        50% { color: #ff9900; } /* Change this to the highlight color you prefer */
+        100% { color: #000; }
+    }
+</style>
                                 <?php endif; ?>        
                             </div>
                         </form>

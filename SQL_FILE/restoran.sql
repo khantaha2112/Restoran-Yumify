@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.0
+-- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Apr 17, 2023 at 10:44 AM
--- Server version: 10.4.27-MariaDB
--- PHP Version: 8.1.12
+-- Generation Time: Nov 21, 2023 at 07:11 PM
+-- Server version: 10.4.28-MariaDB
+-- PHP Version: 8.1.17
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -41,7 +41,8 @@ CREATE TABLE `admins` (
 
 INSERT INTO `admins` (`id`, `adminname`, `email`, `password`, `created_at`) VALUES
 (1, 'admin.first@gmail.com\r\n', 'admin.first@gmail.com', '$2y$10$oG1KZbqhBWJedsBQCS6nVeiQVteQhIvIVScC11jh5pTI4hLaaF/f6', '2023-04-10 10:35:10'),
-(2, 'admin.second@gmail.com', 'admin.second@gmail.com', '$2y$10$.ShXDGS/bgd9zQC3sBI1R.DD/cT9c7CIYl.Ah6lENw3uMKNkf9bu6', '2023-04-10 11:09:07');
+(2, 'admin.second@gmail.com', 'admin.second@gmail.com', '$2y$10$.ShXDGS/bgd9zQC3sBI1R.DD/cT9c7CIYl.Ah6lENw3uMKNkf9bu6', '2023-04-10 11:09:07'),
+(3, 'khan', 'khan@gmail.com', '$2y$10$6aqn9mt7C0NvnGCiKtD3ce2o/7yXjOdkkK3q4xDpndHmfSJtZmFuq', '2023-11-21 18:01:33');
 
 -- --------------------------------------------------------
 
@@ -70,7 +71,9 @@ INSERT INTO `bookings` (`id`, `name`, `email`, `date_booking`, `num_people`, `sp
 (2, 'Mohamed Hassan', 'moha123@gmail.com', '04/11/2023 3:15 PM', 2, 'Rapidiously expedite team driven potentialities with interoperable \"outside the box\" thinking. Professionally formulate cross-platform internaProgressively communicate user friendly internal o', 'Done', 1, '2023-04-09 13:16:01'),
 (4, 'Mohamed Hassan', 'moha123@gmail.com', '04/12/2023 12:40 PM', 2, 'Energistically actualize B2B web-readiness after', 'Pending', 1, '2023-04-11 10:40:46'),
 (5, 'Mohamed Hassan', 'moha123@gmail.com', '04/13/2023 12:45 PM', 2, 'Energistically actualize B2B web-readiness after', 'Pending', 1, '2023-04-11 10:48:59'),
-(6, 'Mohamed Hassan', 'Moha123@gmail.com', '04/12/2023 12:59 PM', 2, 'Quickly grow prospective ideas and backend ', 'Pending', 1, '2023-04-11 11:00:15');
+(6, 'Mohamed Hassan', 'Moha123@gmail.com', '04/12/2023 12:59 PM', 2, 'Quickly grow prospective ideas and backend ', 'Pending', 1, '2023-04-11 11:00:15'),
+(7, 'Md Taha Khan', 'khantaha2112@gmail.com', '11/11/2023 11:49 PM', 1, 'Cofee', 'Confirmed', 4, '2023-11-10 18:19:31'),
+(8, 'Md Taha Khan', 'khantaha2112@gmail.com', '11/18/2023 1:43 PM', 3, 'uyi', 'Pending', 4, '2023-11-15 08:13:54');
 
 -- --------------------------------------------------------
 
@@ -94,7 +97,8 @@ CREATE TABLE `cart` (
 
 INSERT INTO `cart` (`id`, `item_id`, `name`, `price`, `image`, `user_id`, `created-at`) VALUES
 (10, 1, 'chicken wings', '10', 'menu-1.jpg', 1, '2023-04-11 09:22:55'),
-(13, 6, 'steak', '30', 'menu-3.jpg', 1, '2023-04-11 11:01:48');
+(13, 6, 'steak', '30', 'menu-3.jpg', 1, '2023-04-11 11:01:48'),
+(20, 7, 'pizza', '20', 'menu-2.jpg', 5, '2023-11-10 22:16:13');
 
 -- --------------------------------------------------------
 
@@ -152,7 +156,12 @@ INSERT INTO `orders` (`id`, `name`, `email`, `town`, `country`, `zipcode`, `phon
 (7, 'Mohamed Hassan', 'moha@gmail.com', 'town', 'country', 209332, 123034333, 'Progressively communicate user friendly internal o', 10, 1, 'Pending', '2023-04-11 09:37:21'),
 (8, 'Mohamed Hassan', 'moha@gmail.com	', 'sample town', 'sample town', 923, 19232234, 'Efficiently exploit dynamic e-tailers before high-quality core competencies. Quickly administrate ', 40, 1, 'Pending', '2023-04-11 10:38:52'),
 (9, 'Mohamed Hassan', 'moha@gmail.com	', 'sample town', 'sample country', 2923, 10233444, 'Progressively communicate user friendly internal o', 30, 1, 'Pending', '2023-04-11 10:47:40'),
-(10, 'Mohamed Hassan', 'moha@gmail.com', 'sample town', 'sample country', 990032, 1929344, 'Collaboratively plagiarize maintainable products after viral growth strategies. Efficiently aggregate efficient ', 40, 1, 'Pending', '2023-04-11 11:02:45');
+(10, 'Mohamed Hassan', 'moha@gmail.com', 'sample town', 'sample country', 990032, 1929344, 'Collaboratively plagiarize maintainable products after viral growth strategies. Efficiently aggregate efficient ', 40, 1, 'Pending', '2023-04-11 11:02:45'),
+(11, 'Md Taha Khan', 'khantaha2112@gmail.com', 'South Delhi', 'India', 0, 2147483647, 'Tughlakabad gali no 35 galaxy Apartment 110019', 20, 4, 'Confirmed', '2023-11-10 18:23:10'),
+(13, 'ainain', '123@gmail.com', 'dekhi', 'india', 110019, 2147483647, 'H===jjsdsd', 20, 4, 'Pending', '2023-11-13 04:07:05'),
+(14, 'nkkl', 'khantaha2112@gmail.com', 'kll', 'iopp', 0, 0, 'hjj', 10, 4, 'Pending', '2023-11-15 07:04:09'),
+(15, 'fgn b ', 'khantaha2112@gmail.com', 'sfbvsb ', 'dd', 0, 0, 'cv ksx', 10, 4, 'Pending', '2023-11-15 08:17:41'),
+(16, ' ejf,mf', 'khantaha2112@gmail.com', 'fghs', 'India', 0, 2147483647, 'Tughlakabad gali no 35 galaxy Apartment 110019', 10, 4, 'Pending', '2023-11-15 19:22:32');
 
 -- --------------------------------------------------------
 
@@ -195,7 +204,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `email`, `password`, `created_at`) VALUES
-(1, 'Mohamed123', 'moha123@gmail.com', '$2y$10$oG1KZbqhBWJedsBQCS6nVeiQVteQhIvIVScC11jh5pTI4hLaaF/f6', '2023-04-08 09:51:21');
+(4, 'Taha Khan', 'khantaha2112@gmail.com', '$2y$10$Qt0brdn.adckXnUyarqc5.ktlLylCRpk4ranVW6zKmb57zLX489X.', '2023-11-10 18:15:50'),
+(5, 'Taha', 'khantaha8353@gmail.com', '$2y$10$wKozIq3D5F8T4TyhFkaxGe.FQPHVV9Ly2pMCiM1yGeILaVZPTJxg2', '2023-11-10 22:09:44');
 
 --
 -- Indexes for dumped tables
@@ -251,19 +261,19 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `admins`
 --
 ALTER TABLE `admins`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT for table `bookings`
 --
 ALTER TABLE `bookings`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `cart`
 --
 ALTER TABLE `cart`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
 
 --
 -- AUTO_INCREMENT for table `foods`
@@ -275,7 +285,7 @@ ALTER TABLE `foods`
 -- AUTO_INCREMENT for table `orders`
 --
 ALTER TABLE `orders`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
 
 --
 -- AUTO_INCREMENT for table `reviews`
@@ -287,7 +297,7 @@ ALTER TABLE `reviews`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

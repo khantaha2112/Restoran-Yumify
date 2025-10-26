@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Select Restaurants</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <link href="css/restaurants.css" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+</head>
+
+<body class="animated slideInLeft">
+   
+ <section id="top">   
+    <h1 class="display-3 text-white animated slideInLeft">Select Our Restaurants</h1>
+
+    <div class="flex-item">
+        <img class="restaurantImg" src="https://i.pinimg.com/564x/b6/e4/eb/b6e4eb1a376e4902820b357bb6aa3b1d.jpg"
+            alt="Image 1">
+        <div class="content">
+            <h2>Tarka Indian Kitchen</h2>
+            <p>Tarka Indian Kitchen is a culinary retreat that offers a fusion of international flavors. Our chefs craft
+                exquisite dishes using locally-sourced, fresh ingredients. The warm and inviting ambiance, coupled with
+                impeccable service, creates an unforgettable dining experience for both casual diners and connoisseurs
+                alike.</p>
+        </div>
+        <button style="background-color: orange;" onClick="redirectToBooking()" class="myBtn">Book</button>
+    </div>
+
+    <div class="flex-item">
+        <img class="restaurantImg" src="https://i.pinimg.com/564x/74/28/51/7428519f9fb469e5eac48a0b688bf79e.jpg"
+            alt="Image 2">
+        <div class="content">
+            <h2>Mordi's Schnitzel Truck</h2>
+            <p>At Mordi's Schnitzel Truck, we pride ourselves on our ever-changing menu that reflects the best of each
+                season. Our chefs meticulously curate dishes that celebrate the freshest produce and ingredients. The
+                cozy atmosphere and attentive staff ensure a delightful and personalized dining journey for every guest.
+            </p>
+        </div>
+        <button style="background-color: orange;" onClick="redirectToBooking()" class="myBtn">Book</button>
+    </div>
+
+    <div class="flex-item">
+        <img class="restaurantImg" src="https://i.pinimg.com/564x/00/a6/b1/00a6b1a53783c51749c67480a8438d96.jpg"
+            alt="Image 3">
+        <div class="content">
+            <h2>Cheese Boy</h2>
+            <p>Cheese Boy is a vibrant culinary destination that takes you on a global taste adventure. Our
+                menu features a diverse range of spice-infused dishes inspired by cuisines from around the world. With a
+                modern and energetic vibe, we offer a perfect setting for friends and family to enjoy bold and flavorful
+                creations.</p>
+        </div>
+        <button style="background-color: orange;" onClick="redirectToBooking()" class="myBtn">Book</button>
+    </div>
+
+    <div class="flex-item">
+        <img class="restaurantImg" src="https://i.pinimg.com/564x/b8/7e/68/b87e68c40e73919cb1a66e88458a4d79.jpg"
+            alt="Image 4">
+        <div class="content">
+            <h2>Sandwich & Co.</h2>
+            <p>Sandwich & Co. is a haven of serenity where guests can savor delicious meals in a relaxed setting.
+                Our menu emphasizes health-conscious choices, featuring a variety of fresh salads, lean proteins, and
+                vegetarian options. The tranquil ambiance and thoughtful menu make it an ideal spot for those seeking a
+                peaceful dining experience.</p>
+        </div>
+        <button style="background-color: orange;" onClick="redirectToBooking()" class="myBtn">Book</button>
+    </div>
+
+    <div class="flex-item">
+        <img class="restaurantImg" src="https://i.pinimg.com/564x/e4/03/0d/e4030d2b69fceb6d7cfbc752bfbfed07.jpg"
+            alt="Image 5">
+        <div class="content">
+            <h2>Tony Pepperoni</h2>
+            <p>Tony Pepperoni is a waterfront gem that specializes in the finest seafood delicacies.
+                With panoramic views of the harbor, guests can indulge in a culinary journey of ocean-fresh flavors. Our
+                commitment to sustainable sourcing ensures that every dish is not only delicious but also
+                environmentally conscious. The nautical-themed décor adds a touch of maritime charm to the dining
+                experience.</p>
+        </div>
+        <button style="background-color: orange;" onClick="redirectToBooking()" class="myBtn">Book</button>
+    </div>
+</section>
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Company</h4>
+                    <a class="btn btn-link" href="">About Us</a>
+                    <a class="btn btn-link" href="">Contact Us</a>
+                    <a class="btn btn-link" href="">Reservation</a>
+                    <a class="btn btn-link" href="">Privacy Policy</a>
+                    <a class="btn btn-link" href="">Terms & Condition</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contact</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>New Delhi , India</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 9142698713</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>khantaha2112@gmail.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Opening</h4>
+                    <h5 class="text-light fw-normal">Monday - Saturday</h5>
+                    <p>09AM - 09PM</p>
+                    <h5 class="text-light fw-normal">Sunday</h5>
+                    <p>10AM - 08PM</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Newsletter</h4>
+                    <p>We're here because of you. Thank you for choosing us.
+
+                    </p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <input class="form-control border-primary w-100 py-3 ps-4 pe-5" type="text"
+                            placeholder="Your email">
+                        <button type="button"
+                            class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#"></a>
+
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://khantaha2112@gmail.com/credit-removal". Thank you for your support. ***/-->
+                        <a class="border-bottom" href="https://khantaha2112@gmail.com">Md Taha Khan</a><br><br>
+                       <a class="border-bottom" href="https://themewagon.com"
+                            target="_blank"></a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="">Home</a>
+                            <a href="">Cookies</a>
+                            <a href="">Help</a>
+                            <a href="">FQAs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+</body>
+<script>
+    // function redirectToBooking() {
+    //     // Use AJAX to load the "booking" section content from index.html
+    //     $.get('index.html', function (data) {
+    //         // Extract the content of the "booking" section
+    //         var bookingContent = $(data).find('#booking').html();
+
+    //         // Replace the current page content with the "booking" section content
+    //         $('body').html(bookingContent);
+    //     });
+    // }
+    function redirectToBooking() {
+        // Redirect to the "booking" section in index.html
+        window.location.href = 'booking.php';
+    }
+</script>
+
+</html>

@@ -29,8 +29,9 @@
                     <div class="row align-items-center g-5">
                         <div class="col-lg-6 text-center text-lg-start">
                             <h1 class="display-3 text-white animated slideInLeft">Enjoy Our<br>Delicious Meal</h1>
-                            <p class="text-white animated slideInLeft mb-4 pb-2">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
-                            <a href="<?php echo APPURL; ?>/booking.php" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Book A Table</a>
+                            <p  class="text-white animated slideInLeft mb-4 pb-2" style ="text-align: justify; text-justify: justify; background-color: ; padding: 1rem; font-size: 1rem;" >Try us once, and you'll be captivated by the extraordinary blend of flavors, the warmth of our service, quality and the dedication to culinary excellence.YumiFy is not just a place to eat, it's an invitation to a continuous celebration of taste.</p>
+                            <!-- <a href="<?php echo APPURL; ?>/booking.php" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Book A Table</a> -->
+                            <a href="<?php echo APPURL; ?>/restaurants.html" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft">Book A Table</a>
                         </div>
                         <div class="col-lg-6 text-center text-lg-end overflow-hidden">
                             <img class="img-fluid" src="img/hero.png" alt="">
@@ -51,7 +52,7 @@
                             <div class="p-4">
                                 <i class="fa fa-3x fa-user-tie text-primary mb-4"></i>
                                 <h5>Master Chefs</h5>
-                                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                <p  style ="text-align: justify; text-justify: justify;" > Cooking is an art, master chefs are the artists who turn every meal into a masterpiece.</p>
                             </div>
                         </div>
                     </div>
@@ -60,7 +61,7 @@
                             <div class="p-4">
                                 <i class="fa fa-3x fa-utensils text-primary mb-4"></i>
                                 <h5>Quality Food</h5>
-                                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                <p  style ="text-align: justify; text-justify: justify;" >Experience the essence of authenticity – where quality ingredients meet culinary passion.</p>
                             </div>
                         </div>
                     </div>
@@ -69,7 +70,7 @@
                             <div class="p-4">
                                 <i class="fa fa-3x fa-cart-plus text-primary mb-4"></i>
                                 <h5>Online Order</h5>
-                                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                <p  style ="text-align: justify; text-justify: justify;" >Click, order, indulge because your favorite meals are just a few clicks away.</p>
                             </div>
                         </div>
                     </div>
@@ -78,7 +79,7 @@
                             <div class="p-4">
                                 <i class="fa fa-3x fa-headset text-primary mb-4"></i>
                                 <h5>24/7 Service</h5>
-                                <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+                                <p  style ="text-align: justify; text-justify: justify;" >Midnight cravings or early morning delights – our 24/7 service is your anytime solution.</p>
                             </div>
                         </div>
                     </div>
@@ -111,8 +112,8 @@
                     <div class="col-lg-6">
                         <h5 class="section-title ff-secondary text-start text-primary fw-normal">About Us</h5>
                         <h1 class="mb-4">Welcome to <i class="fa fa-utensils text-primary me-2"></i>Restoran</h1>
-                        <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos erat ipsum et lorem et sit, sed stet lorem sit.</p>
-                        <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                        <p class="mb-4" style= "text-align:justify" >Welcome to YumiFy, a culinary sanctuary where we fuse exceptional food with heartfelt hospitality, creating an unforgettable experience for every guest. Our journey began with a dream to redefine dining, evolving into YumiFy—a haven for those seeking more than just a meal.Join us at YumiFy, where every meal is an invitation to savor life's delicious moments—we can't wait to share the YumiFy experience with you.</p>
+                        <p class="mb-4"  style= "text-align:justify"  >To plan your YumiFy experience seamlessly, use our  <strong> "Book a Table" </strong> option here for special celebrations or impromptu gatherings. YumiFy is not just a restaurant; it's a vision brought to life by a passionate team dedicated to making your dining moments extraordinary./p>
                         <div class="row g-4 mb-4">
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center border-start border-5 border-primary px-3">
@@ -251,9 +252,9 @@
             <div class="row g-0">
                 <div class="col-md-6">
                     <div class="video">
-                        <button type="button" class="btn-play" data-bs-toggle="modal" data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
+                        <!-- <button type="button" class="btn-play" data-bs-toggle="modal" data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
                             <span></span>
-                        </button>
+                        </button> -->
                     </div>
                 </div>
                 <div class="col-md-6 bg-dark d-flex align-items-center">
@@ -302,7 +303,17 @@
                                         <button name="submit" class="btn btn-primary w-100 py-3" type="submit">Book Now</button>
                                     </div>
                                 <?php else : ?>
-                                    <p>login to book a table</p>
+                                    <p class="text-center" style=" font-size: 22px; font-weight: bold; animation: highlightText 1s ease-in-out infinite;">
+    First Login to Book a Table
+</p>
+
+<style>
+    @keyframes highlightText {
+        0% { color: #000; }
+        50% { color: #ff9900; } /* Change this to the highlight color you prefer */
+        100% { color: #000; }
+    }
+</style>
                                 <?php endif; ?>        
                             </div>
                         </form>
@@ -326,7 +337,7 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div>f
         </div>
         <!-- Reservation Start -->
 
@@ -335,17 +346,17 @@
         <div class="container-xxl pt-5 pb-3">
             <div class="container">
                 <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Team Members</h5>
-                    <h1 class="mb-5">Our Master Chefs</h1>
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal"> Honoring Our Revered Restaurant Collaborators</h5>
+                    <h1 class="mb-5">Savor the Extraordinary</h1>
                 </div>
                 <div class="row g-4">
                     <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
                         <div class="team-item text-center rounded overflow-hidden">
                             <div class="rounded-circle overflow-hidden m-4">
-                                <img class="img-fluid" src="img/team-1.jpg" alt="">
+                                <img class="img-fluid" src="img/team-1.png" alt="">
                             </div>
-                            <h5 class="mb-0">Alex</h5>
-                            <small>Chef</small>
+                            <h5 class="mb-0">Tasty Foods</h5>
+                            <small>New Delhi</small>
                             <div class="d-flex justify-content-center mt-3">
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
@@ -356,10 +367,10 @@
                     <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
                         <div class="team-item text-center rounded overflow-hidden">
                             <div class="rounded-circle overflow-hidden m-4">
-                                <img class="img-fluid" src="img/team-2.jpg" alt="">
+                                <img class="img-fluid" src="img/team-2.png" alt="">
                             </div>
-                            <h5 class="mb-0">Jake</h5>
-                            <small>Staff Manager</small>
+                            <h5 class="mb-0">Good Food</h5>
+                            <small>Gurgaon</small>
                             <div class="d-flex justify-content-center mt-3">
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
@@ -370,10 +381,10 @@
                     <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
                         <div class="team-item text-center rounded overflow-hidden">
                             <div class="rounded-circle overflow-hidden m-4">
-                                <img class="img-fluid" src="img/team-3.jpg" alt="">
+                                <img class="img-fluid" src="img/team-3.png" alt="">
                             </div>
-                            <h5 class="mb-0">Paul</h5>
-                            <small>Sous chef</small>
+                            <h5 class="mb-0">Vegan Delights</h5>
+                            <small>Noida</small>
                             <div class="d-flex justify-content-center mt-3">
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
@@ -384,10 +395,10 @@
                     <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
                         <div class="team-item text-center rounded overflow-hidden">
                             <div class="rounded-circle overflow-hidden m-4">
-                                <img class="img-fluid" src="img/team-4.jpg" alt="">
+                                <img class="img-fluid" src="img/team-4.avif" alt="">
                             </div>
-                            <h5 class="mb-0">John</h5>
-                            <small>Head chef</small>
+                            <h5 class="mb-0">Tea House</h5>
+                            <small>Gurgaon</small>
                             <div class="d-flex justify-content-center mt-3">
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
                                 <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
@@ -406,7 +417,7 @@
             <div class="container">
                 <div class="text-center">
                     <h5 class="section-title ff-secondary text-center text-primary fw-normal">Testimonial</h5>
-                    <h1 class="mb-5">Our Clients Say!!!</h1>
+                    <h1 class="mb-5">Echoes of Satisfaction!!!</h1>
                 </div>
                 <div class="owl-carousel testimonial-carousel">
                     <?php foreach($reviews as $review) : ?>

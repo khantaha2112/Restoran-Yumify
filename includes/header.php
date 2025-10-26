@@ -1,11 +1,23 @@
 <?php 
-
+    error_reporting(0);
+    include_once "config/config.php";
+    // include_once "libs/App.php";
+    
     $app = new App;
     $app->startingSession();
 
     define("APPURL", "http://localhost/restoran");
     define("APPIMAGES", "http://localhost/restoran/admin-panel/foods-admins/foods-images");
 
+    
+
+    if(isset($_SESSION['user_id'])) {
+        $query = "SELECT COUNT(*) as num_products FROM cart WHERE user_id='$_SESSION[user_id]'";
+        $cart_itmes = $app->selectOne($query);
+    // print_r($cart_itmes->num_products);
+    // die();
+    
+    }
 
 ?><!DOCTYPE html>
 <html lang="en">
@@ -18,7 +30,7 @@
     <meta content="" name="description">
 
     <!-- Favicon -->
-    <link href="<?php echo APPURL; ?>/img/favicon.ico" rel="icon">
+    <link href="<?php echo APPURL; ?>/img/faveicon.png" rel="icon">
 
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,6 +51,9 @@
 
     <!-- Template Stylesheet -->
     <link href="<?php echo APPURL; ?>/css/style.css" rel="stylesheet">
+
+    <!-- Chatbot Stylesheet -->
+    <link href="<?php echo APPURL; ?>/css/chatbot.css" rel="stylesheet">
 </head>
 
 <body>
@@ -56,7 +71,21 @@
         <div class="container-xxl position-relative p-0">
             <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
                 <a href="<?php echo APPURL; ?>" class="navbar-brand p-0">
-                    <h1 class="text-primary m-0"><i class="fa fa-utensils me-3"></i>Restoran</h1>
+
+                <style>
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+</style>
+
+<h1 class="text-primary m-0">
+    <i class="fa fa-utensils me-3"></i>Restoran : 
+    <span style="animation: blink 1s infinite;">YumiFy</span>
+</h1>
+
+                    <!-- <h1 class="text-primary m-0"><i class="fa fa-utensils me-3"></i>Restoran : YumiFy</h1> -->
                     <!-- <img src="img/logo.png" alt="Logo"> -->
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
@@ -66,14 +95,16 @@
                     <div class="navbar-nav ms-auto py-0 pe-4">
                         <a href="<?php echo APPURL; ?>" class="nav-item nav-link active">Home</a>
                         <a href="<?php echo APPURL; ?>/about.php" class="nav-item nav-link">About</a>
+                        <a href="<?php echo APPURL; ?>/menu.php" class="nav-item nav-link">Menu</a>
                         <a href="<?php echo APPURL; ?>/service.php" class="nav-item nav-link">Service</a>
                         <a href="<?php echo APPURL; ?>/contact.php" class="nav-item nav-link">Contact</a>
                         <?php if(isset($_SESSION['username'])) : ?>
-                        <a href="<?php echo APPURL; ?>/booking.php" class="nav-item nav-link">Booking</a>
+                        <a href="<?php echo APPURL; ?>/restaurants.html" class="nav-item nav-link">Booking</a>
 
-                        <a href="<?php echo APPURL; ?>/food/cart.php" class="nav-item nav-link"><i class="fa-sharp fa-solid fa-cart-shopping"></i>Cart</a>
+                        <a href="<?php echo APPURL; ?>/food/cart.php" class="nav-item nav-link"><i class="bi bi-cart4" style="font-size:22px;display:flex;"> </i> <span class="cart_num"><?= $cart_itmes->num_products ?></span> </a>
                         <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-person-circle"></i>
                                    <?php echo $_SESSION['username']; ?>
                                 </a>
                                 <ul class="dropdown-menu" aria-labelledby="navbarDropdown">

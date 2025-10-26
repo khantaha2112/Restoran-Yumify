@@ -22,7 +22,11 @@
 <div id="wrapper">
     <nav class="navbar header-top fixed-top navbar-expand-lg  navbar-dark bg-dark">
       <div class="container">
-      <a class="navbar-brand" href="#">LOGO</a>
+      <!-- <a class="navbar-brand" href="#">LOGO</a> -->
+      <h1 class="text-white m-0">
+    <i class="fa fa-utensils me-3"></i>Restoran : 
+    <span style="animation: blink 1s infinite;">YumiFy</span>
+</h1>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-controls="navbarText"
         aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>

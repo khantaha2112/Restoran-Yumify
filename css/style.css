@@ -20,7 +20,7 @@
 .back-to-top {
     position: fixed;
     display: none;
-    right: 45px;
+    left: 45px;
     bottom: 45px;
     z-index: 99;
 }
@@ -476,4 +476,22 @@
     margin-right: 0;
     padding-right: 0;
     border-right: none;
+}
+.cart_num {
+    position: absolute;
+    top: 25px;
+    font-weight: 400;
+    text-align: center;
+    background: #FEA116 !important;
+    width: 18px;
+    height: 20px;
+    font-size: 15px;
+    right: -10px;
+}
+ .nav-link:hover .cart_num {
+    color: #fff !important;
+ }
+
+ .sticky-top.navbar-dark .navbar-nav .nav-link .cart_num{
+    top: 11px;
 }
